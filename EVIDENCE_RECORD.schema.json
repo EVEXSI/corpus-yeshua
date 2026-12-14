@@ -1,0 +1,22 @@
+{
+  "$schema": "EVEZ CORPUS YESHUA evidence record v0.1",
+  "required": ["record_id", "saying_id", "stratum", "language", "transcription"],
+  "fields": {
+    "record_id": "stable hash-linked id",
+    "saying_id": "canonical saying reference (e.g. Mark 5:41, Thom 77)",
+    "stratum": "one of: said | remembered | recorded | translated | reconstructed",
+    "language": "aramaic | greek | coptic | syriac | latin | english",
+    "transcription": "the characters that survive",
+    "transliteration": "romanization",
+    "gloss": "literal reading, not doctrine",
+    "witness": [{"manuscript": "siglum", "location": "line/fragment", "date": "approx", "provenance": "channel"}],
+    "variants": [{"witness": "siglum", "reading": "chars", "note": "why it differs"}],
+    "grammar": {"person": null, "number": null, "tense_mood": null, "notes": null},
+    "lexical_roots": [],
+    "semitic_antecedent": {"reconstruction": null, "confidence": null, "basis": null},
+    "unresolved": ["what this record cannot establish"],
+    "ancestry": "provenance cluster id - COURT audits this",
+    "receipt_hash": "sha256 of this record body, sealed via evez-difference receipts"
+  },
+  "standing_rule": "five strata never mix: what was said, what was remembered, what was recorded, what translators transformed, what researchers reconstructed. Ancestry is audited by Witness Court - a thousand copies of one manuscript are ONE witness."
+}
