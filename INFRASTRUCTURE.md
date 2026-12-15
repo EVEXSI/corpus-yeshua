@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: CC-BY-4.0 -->
+<!-- (c) 2026 Steven V. Crawford-Maggard / EvezArt -->
 # INFRASTRUCTURE — the original-language excavation benches
 
 | Archive | What to master |

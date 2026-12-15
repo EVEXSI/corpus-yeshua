@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: CC-BY-4.0 -->
+<!-- (c) 2026 Steven V. Crawford-Maggard / EvezArt -->
 # CORPUS YESHUA — ipsissima verba, auditable
 
 > Do not merely translate the word. Reconstruct the history of its transformation.

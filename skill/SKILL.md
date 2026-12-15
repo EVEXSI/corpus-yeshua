@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: CC-BY-4.0 -->
+<!-- (c) 2026 Steven V. Crawford-Maggard / EvezArt -->
 ---
 name: corpus-yeshua
 description: "Auditable linguistic forensics for attributed sayings: five-strata evidence records (said/remembered/recorded/translated/reconstructed), manuscript witnesses, variants, Semitic antecedents, Witness-Court-audited provenance. Use for any 'what did the source actually say' investigation."
